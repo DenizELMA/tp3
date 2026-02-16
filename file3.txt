@@ -1,1 +1,2 @@
 Ceci est le contenu de file3.txt
+Ajout de contenu supplémentaire à file3.txt
